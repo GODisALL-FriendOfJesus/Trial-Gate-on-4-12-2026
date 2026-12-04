@@ -3,7 +3,7 @@ import { useState, useCallback, } from "react";
 export function usePosts() {
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState(null);
+  //const [error, setError] = useState(null);
   const lastUrlRef = useRef("");
 
   const fetchPosts = useCallback(async (url) => {
