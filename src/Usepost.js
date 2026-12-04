@@ -1,17 +1,17 @@
-import { useState, useCallback, } from "react";
+import { useState, useCallback ,useRef} from "react";
 
 export function usePosts() {
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
- // const lastUrlRef = useRef("");
+  const lastUrlRef = useRef("");
 
-  const fetchPosts = useCallback(async (url) => {
-    const trimmedUrl = url.trim();
-    if (!trimmedUrl) {
-      setError("Please enter a valid URL.");
-      return;
-    }
+//   const fetchPosts = useCallback(async (url) => {
+//     const trimmedUrl = url.trim();
+//     if (!trimmedUrl) {
+//       setError("Please enter a valid URL.");
+//       return;
+//     }
 
     lastUrlRef.current = trimmedUrl;
     setLoading(true);
