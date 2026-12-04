@@ -1,4 +1,4 @@
-import { useState, useCallback, useRef } from "react";
+import { useState,  useRef } from "react";
 
 export function usePosts() {
   const [posts, setPosts] = useState([]);
